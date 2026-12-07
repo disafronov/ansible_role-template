@@ -1,3 +1,9 @@
+## [1.4.23](https://github.com/disafronov/ansible_role-template/compare/v1.4.22...v1.4.23) (2026-12-07)
+
+### Code Refactoring
+
+* sync from disafronov/semantic-basic-template v4.0.5 ([57cd1f2](https://github.com/disafronov/ansible_role-template/commit/57cd1f24e47bf9a5fae52cb6dc0ca4313374d660))
+
 ## [1.4.22](https://github.com/disafronov/ansible_role-template/compare/v1.4.21...v1.4.22) (2026-11-23)
 
 ### Code Refactoring
